@@ -1,0 +1,52 @@
+% =====================================================================
+% main.tex -- Geometry-aware neural operator surrogates for external
+% aerodynamics: single-column arXiv build.
+%
+% Build:  latexmk -pdf main.tex        (or: pdflatex, bibtex, pdflatex x2)
+% The two-column build is main_twocol.tex; both share body.tex.
+% =====================================================================
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{subcaption}
+\usepackage{xcolor}
+\usepackage[numbers,sort&compress]{natbib}
+\PassOptionsToPackage{hyphens}{url}
+\usepackage[colorlinks=true,allcolors=blue]{hyperref}
+% Let \url break at underscores too (the repository name is underscore-heavy).
+\expandafter\def\expandafter\UrlBreaks\expandafter{\UrlBreaks\do\_}
+\usepackage{siunitx}
+\usepackage[expansion=false]{microtype}
+\usepackage{adjustbox}
+
+\bibliographystyle{plainnat}
+
+\input{macros}
+
+% Wide-float environments: in the single-column build they are ordinary
+% floats; main_twocol.tex maps them to figure*/table* instead.
+\newenvironment{widefigure}{\begin{figure}[t]\centering}{\end{figure}}
+\newenvironment{widetable}{\begin{table}[t]\centering}{\end{table}}
+
+% Let paragraph breaking stretch a little before producing overfull lines.
+\emergencystretch=1.5em
+
+\title{Geometry-Aware Neural Operator Surrogates for External Aerodynamics:\\
+       Physics Consistency, Out-of-Distribution Generalization\\
+       and Calibrated Uncertainty}
+\author{T. Amin\thanks{Correspondence: \texttt{taimooramin419@gmail.com}. Code,
+        split manifests, model configurations and the Fluent verification set:
+        \url{https://github.com/cocomo069/geometry-aware-neural-operator-audit}.}}
+\date{\today}
+
+\begin{document}
+\maketitle
+
+\input{body}
+
+\end{document}

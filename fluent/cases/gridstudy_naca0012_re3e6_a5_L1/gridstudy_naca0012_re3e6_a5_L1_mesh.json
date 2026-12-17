@@ -1,0 +1,62 @@
+{
+  "naca_digits": "0012",
+  "re": 3000000.0,
+  "aoa_deg": 5.0,
+  "mesh_level": 1,
+  "chord": 1.0,
+  "rho": 1.184,
+  "mu": 1.85e-05,
+  "nu": 1.5625e-05,
+  "u_inf": 46.875,
+  "a_ref": 1.0,
+  "y_plus_target": 0.375,
+  "boundary_layer": {
+    "re_c": 3000000.0,
+    "cf": 0.0030879503693483122,
+    "tau_w": 4.016747941378859,
+    "u_tau": 1.841880451912542,
+    "y1_centre": 3.181191805318221e-06,
+    "first_cell_height": 6.362383610636442e-06
+  },
+  "grid": {
+    "na": 170,
+    "nw": 42,
+    "nj": 74,
+    "ni": 254,
+    "n_cells": 18796,
+    "n_nodes_logical": 19125,
+    "te": [
+      0.9971460235688092,
+      -0.06536680706074363
+    ],
+    "wake_growth": 1.1508744493427963,
+    "normal_growth": 1.2048413565606544,
+    "first_cell": 6.362383610636442e-06,
+    "shortest_ray": 29.75095930434217,
+    "r_far": 30.0,
+    "x_out": 30.0,
+    "chord": 1.0,
+    "smooth_sweeps": 0,
+    "outer_uniformity": 1.0,
+    "wake_normal_blend": 1.0
+  },
+  "quality": {
+    "n_cells": 18796,
+    "min_area": 2.1953841730648627e-09,
+    "max_area": 4.0829941927486,
+    "min_jacobian": 2.1953820458443726e-09,
+    "max_aspect_ratio": 5350.728164064024,
+    "min_orthogonality": 0.26538809198764013,
+    "mean_orthogonality": 0.7627345244399698
+  },
+  "counts": {
+    "n_nodes": 19082,
+    "n_cells": 18796,
+    "n_faces": 37878,
+    "n_faces_airfoil": 170,
+    "n_faces_farfield": 254,
+    "n_faces_outlet": 148,
+    "n_faces_interior": 37306
+  },
+  "mesh_file": "fluent/cases/gridstudy_naca0012_re3e6_a5_L1/gridstudy_naca0012_re3e6_a5_L1.msh"
+}

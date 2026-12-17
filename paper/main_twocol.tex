@@ -1,0 +1,50 @@
+% =====================================================================
+% main_twocol.tex -- two-column build of the same paper (shares body.tex
+% with main.tex; wide floats become figure*/table*).
+%
+% Build:  latexmk -pdf main_twocol.tex
+% =====================================================================
+\documentclass[10pt,twocolumn]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[margin=0.75in,columnsep=0.28in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{subcaption}
+\usepackage{xcolor}
+\usepackage[numbers,sort&compress]{natbib}
+\PassOptionsToPackage{hyphens}{url}
+\usepackage[colorlinks=true,allcolors=blue]{hyperref}
+% Let \url break at underscores too (the repository name is underscore-heavy).
+\expandafter\def\expandafter\UrlBreaks\expandafter{\UrlBreaks\do\_}
+\usepackage{siunitx}
+\usepackage[expansion=false]{microtype}
+\usepackage{adjustbox}
+
+\bibliographystyle{plainnat}
+
+\input{macros}
+
+% Wide floats span both columns in this build.
+\newenvironment{widefigure}{\begin{figure*}[t]\centering}{\end{figure*}}
+\newenvironment{widetable}{\begin{table*}[t]\centering}{\end{table*}}
+
+% Let paragraph breaking stretch a little before producing overfull lines.
+\emergencystretch=1.5em
+
+\title{Geometry-Aware Neural Operator Surrogates for External Aerodynamics:\\
+       Physics Consistency, Out-of-Distribution Generalization\\
+       and Calibrated Uncertainty}
+\author{T. Amin\thanks{Correspondence: \texttt{taimooramin419@gmail.com}. Code,
+        split manifests, model configurations and the Fluent verification set:
+        \url{https://github.com/cocomo069/geometry-aware-neural-operator-audit}.}}
+\date{\today}
+
+\begin{document}
+\maketitle
+
+\input{body}
+
+\end{document}
